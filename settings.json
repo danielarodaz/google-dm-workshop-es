@@ -10,6 +10,36 @@
 			"closed": false
 		},
 		{
+			"name": "Comida argentina",
+			"description": "Gastronomia de Argentina, carne argentina, chorizo, empanadas, mate",
+			"closed": false
+		},
+		{
+			"name": "Comida italiana",
+			"description": "Gastronomia de Italia, pasta, lasagna, pan",
+			"closed": false
+		},
+		{
+			"name": "Comida colombiana",
+			"description": "Gastronomia de Colombia, ajiaco, sopa, frijoles, bandeja paisa, arepa",
+			"closed": false
+		},
+		{
+			"name": "Comida mexicana",
+			"description": "Gastronomia de Mexico, tacos, burritos, enchiladas",
+			"closed": false
+		},
+		{
+			"name": "Comida china",
+			"description": "Gastronomia de China, arroz chino",
+			"closed": false
+		},
+		{
+			"name": "Comida japonesa",
+			"description": "Gastronomia de Japon, sushi",
+			"closed": false
+		},
+		{
 			"name": "Terraza",
 			"description": "Al aire libre, arriba de todo. Quiero tomar aire, ver la ciudad, subir al último piso.",
 			"closed": false

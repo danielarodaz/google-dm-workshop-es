@@ -13,6 +13,15 @@ export function plan( answer, allFloors, threshold ) {
 	const pickedFloor = allFloors.find( ( floor ) => floor.id === answer.label );
 
 	// Acá escribís las reglas en el taller. Hasta entonces el ascensor va a cualquier piso que elija el modelo.
+	// El modelo no está suficientemente seguro. El ascensor se queda.
+	if ( answer.confidence < threshold ) {
+		return;
+	}
+
+	// El piso está cerrado. El ascensor se queda.
+	if ( pickedFloor.closed ) {
+		return;
+	}
 
 	return pickedFloor;
 }
